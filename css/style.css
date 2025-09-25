@@ -1,0 +1,377 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto';
+}
+
+body{
+    background-color: #1a1a1a;
+}
+
+.container-principal{
+    width: 80%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.cabecalho{
+    padding: 20px 0;
+}
+
+.navegacao{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff6b35;
+}
+
+.menu-navegacao{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.item-menu a{
+    color: #ccc;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.item-menu a:hover, .item-menu a.ativo{
+    color: #ff6b35;
+}
+
+.botao-contratar{
+    background: #ff6b35;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.botao-contratar:hover{
+    background: #e55a2e;
+}
+
+.secao-principal{
+    padding: 50px 0;
+}
+
+.conteudo-principal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.lado-esquerdo{
+    padding-right: 50px;
+}
+
+.saudacao{
+    color: #ccc;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.nome{
+    font-size: 48px;
+    font-weight: bold;
+    color: #ccc;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.profissao{
+    font-size: 48px;
+    font-weight: bold;
+    color: #ff6b35;
+    margin-bottom: 40px;
+    line-height: 1.2;
+}
+
+.redes-sociais{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.link-rede-social{
+    width: 50px;
+    height: 50px;
+    background: #333;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.link-rede-social:hover{
+    background: #ff6b35;
+}
+
+.botoes-acao{
+    display: flex;
+    gap: 20px;
+}
+
+.botao-primario{
+    background: #ff6b35;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-primario:hover{
+    background: #e55a2e;
+}
+
+.botao-secundario{
+    background: transparent;
+    color: #ccc;
+    padding: 15px 30px;
+    border: 2px solid #555;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-secundario:hover{
+    border-color: #ff6b35;
+    color: #ff6b35;
+}
+
+.lado-direito{
+    display: flex;
+    justify-content: center;
+}
+
+.container-imagem{
+    width: 400px;
+    height: 500px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.foto-perfil{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.estatisticas{
+    display: flex;
+    background-color: #2d2d2d;
+    padding: 15px;
+    width: fit-content;
+    gap: 30px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+.item-estatistica{
+    text-align: left;
+}
+
+.numero-estatistica{
+    font-size: 36px;
+    font-weight: bold;
+    color: #ff6b35;
+    margin-bottom: 5px;
+}
+
+.descricao-estatistica{
+    color: #ccc;
+    font-size: 16px;
+}
+
+.sobre{
+    padding: 80px 0;
+    color: #ccc;
+    text-align: center;
+}
+
+.sobre h2{
+    color: #ff6b35;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.sobre p{
+    max-width: 700px;
+    margin: 0 auto 30px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.habilidades{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    font-size: 40px;
+    color: #ff6b35;
+}
+
+.portfolio{
+    padding: 80px 0;
+    text-align: center;
+}
+
+.portfolio h2{
+    color: #ff6b35;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.grid-projetos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: ;
+}
+
+.grid-projetos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.projeto{
+    background: #2d2d2d;
+    padding: 50px 20px;
+    border-radius: 10px;
+    color: white;
+    transition: transform 0.3s;
+}
+
+.contato{
+    padding: 80px 0;
+    text-align: center;
+}
+
+.contato h2{
+    color: #ff6b35;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.form-contato{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.form-contato input, .form-contato textarea{
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #2d2d2d;
+    color: white;
+    font-size: 16px;
+}
+
+.form-contato textarea{
+    min-height: 120px;
+    resize: none;
+}
+
+.footer{
+    background: #2d2d2d;
+    padding: 30px 0;
+    text-align: center;
+    color: #ccc;
+    margin-top: 50px;
+    border-top: 2px solid #2d2d2d;
+}
+
+@media (max-width: 768px){
+
+    .navegacao{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu-navegacao{
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .lado-esquerdo{
+        padding: 0;
+        width: 100%;
+    }
+
+    .botao-contratar{
+        width: 100%;
+    }
+
+    .conteudo-principal{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lado-direito .container-imagem{
+        width: 250px;
+        height: 350px;
+    }
+
+    .nome, .profissao{
+        font-size: 36px;
+    }
+
+    .saudacao{
+        font-size: 16px;
+    }
+
+    .estatisticas{
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .grid-projetos{
+        grid-template-columns: 1fr;
+    }
+
+    .projeto{
+        padding: 40px 15px;
+    }
+
+    .habilidades{
+        gap: 15px;
+        font-size: 30px;
+    }
+
+    .form-contato{
+        max-width: 100%;
+        padding: 0 10px;
+    }
+}
