@@ -251,7 +251,6 @@ body{
     display: flex;
     flex-wrap: wrap;
     gap: 30px;
-    justify-content: ;
 }
 
 .grid-projetos {
@@ -361,8 +360,18 @@ body{
         grid-template-columns: 1fr;
     }
 
-    .projeto{
+    .grid-projetos .projeto{
         padding: 40px 15px;
+    }
+
+    .grid-projetos .projeto a {
+        text-decoration: none;
+        color: white;
+        transition: color 0.3s;
+    }
+    
+    .grid-projetos .projeto a:hover {
+        color: #ff6b35; /* opcional, para manter o efeito de hover */
     }
 
     .habilidades{
